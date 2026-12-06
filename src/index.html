@@ -1,18 +1,19 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Alan Tokin — KBTU Information Systems student and software development portfolio.">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="Alan Tokin — KBTU Information Systems student and software development portfolio." name="description"/>
 <title>Alan Tokin — Portfolio</title>
-<link rel="stylesheet" href="css/styles.css">
-<link rel="stylesheet" href="css/cinematic.css">
-<script type="module" src="js/app.js">
+<link href="css/styles.css" rel="stylesheet"/>
+<link href="css/cinematic.css" rel="stylesheet"/>
+<script src="js/app.js" type="module">
 </script>
 </head>
 <body>
-<a href="#main" class="skip-link" data-i18n="skip">Skip to content</a>
-<div class="atmosphere" aria-hidden="true">
+<a class="skip-link" data-i18n="skip" href="#main">Skip to content</a>
+<div aria-hidden="true" class="atmosphere">
 <div class="caustics">
 </div>
 <div class="rays">
@@ -21,262 +22,217 @@
 <div class="grain">
 </div>
 </div>
-<div class="route-fx" aria-hidden="true"><i></i><i></i><i></i></div>
+<div aria-hidden="true" class="route-fx"><i></i><i></i><i></i></div>
 <header class="utility">
-<a class="back-control" id="back-control" href="#view-menu" hidden>
+<a class="back-control" hidden="" href="#view-menu" id="back-control">
 <span aria-hidden="true">↖</span>
-<span  data-i18n="back">Main menu</span>
+<span data-i18n="back">Main menu</span>
 </a>
-<div class="locale-control" id="locale-control" hidden>
-<label class="sr-only" for="locale" data-i18n="localeLabel">Select language</label>
+<div class="locale-control" hidden="" id="locale-control">
+<label class="sr-only" data-i18n="localeLabel" for="locale">Select language</label>
 <select id="locale">
-<option value="en" lang="en">English</option>
-<option value="ru" lang="ru">Русский</option>
-<option value="kk" lang="kk">Қазақша</option>
+<option lang="en" value="en">English</option>
+<option lang="ru" value="ru">Русский</option>
+<option lang="kk" value="kk">Қазақша</option>
 </select>
 </div>
 </header>
 <main id="main" tabindex="-1">
-<section id="view-menu" class="view main-menu" data-route="menu" aria-labelledby="menu-heading">
-<div class="paper-shard" aria-hidden="true">
+<section aria-labelledby="menu-heading" class="view main-menu" data-route="menu" id="view-menu">
+<div aria-hidden="true" class="paper-shard">
 </div>
-<div class="giant-type" aria-hidden="true">ALAN<br>TOKIN</div>
-<div class="menu-graphic" aria-hidden="true"><span>03</span><i></i><b>AT / 2026</b></div>
-
+<div aria-hidden="true" class="giant-type">ALAN<br/>TOKIN</div>
+<div aria-hidden="true" class="menu-graphic"><span>03</span><i></i><b>AT / 2026</b></div>
 <div class="identity">
 <p class="identity-kicker">KBTU / 03</p>
 <h1 id="menu-heading" tabindex="-1">Alan Tokin</h1>
 <p data-i18n="role">Information Systems student</p>
 </div>
-<nav class="game-menu" aria-label="Main navigation" data-i18n-aria="navLabel">
+<nav aria-label="Main navigation" class="game-menu" data-i18n-aria="navLabel">
 <p class="menu-prompt" data-i18n="menuPrompt">Choose a destination</p>
 <ul>
 <li style="--i:0">
-<a href="#view-home" data-route-link="home" class="menu-item" data-menu-item>
-<span class="menu-index" aria-hidden="true">01</span>
+<a class="menu-item" data-menu-item="" data-route-link="home" href="#view-home">
+<span aria-hidden="true" class="menu-index">01</span>
 <span class="menu-word" data-i18n="home">Home</span>
 </a>
 </li>
 <li style="--i:1">
-<a href="#view-profile" data-route-link="profile" class="menu-item" data-menu-item>
-<span class="menu-index" aria-hidden="true">02</span>
+<a class="menu-item" data-menu-item="" data-route-link="profile" href="#view-profile">
+<span aria-hidden="true" class="menu-index">02</span>
 <span class="menu-word" data-i18n="profile">Profile</span>
 </a>
 </li>
 <li style="--i:2">
-<a href="#view-skills" data-route-link="skills" class="menu-item" data-menu-item>
-<span class="menu-index" aria-hidden="true">03</span>
+<a class="menu-item" data-menu-item="" data-route-link="skills" href="#view-skills">
+<span aria-hidden="true" class="menu-index">03</span>
 <span class="menu-word" data-i18n="skills">Skills</span>
 </a>
 </li>
 <li style="--i:3">
-<a href="#view-projects" data-route-link="projects" class="menu-item" data-menu-item>
-<span class="menu-index" aria-hidden="true">04</span>
+<a class="menu-item" data-menu-item="" data-route-link="projects" href="#view-projects">
+<span aria-hidden="true" class="menu-index">04</span>
 <span class="menu-word" data-i18n="projects">Projects</span>
 </a>
 </li>
 <li style="--i:4">
-<a href="#view-education" data-route-link="education" class="menu-item" data-menu-item>
-<span class="menu-index" aria-hidden="true">05</span>
+<a class="menu-item" data-menu-item="" data-route-link="education" href="#view-education">
+<span aria-hidden="true" class="menu-index">05</span>
 <span class="menu-word" data-i18n="education">Education</span>
 </a>
 </li>
 <li style="--i:5">
-<a href="#view-interests" data-route-link="interests" class="menu-item" data-menu-item>
-<span class="menu-index" aria-hidden="true">06</span>
+<a class="menu-item" data-menu-item="" data-route-link="interests" href="#view-interests">
+<span aria-hidden="true" class="menu-index">06</span>
 <span class="menu-word" data-i18n="interests">Interests</span>
 </a>
 </li>
 <li style="--i:6">
-<a href="#view-contact" data-route-link="contact" class="menu-item" data-menu-item>
-<span class="menu-index" aria-hidden="true">07</span>
+<a class="menu-item" data-menu-item="" data-route-link="contact" href="#view-contact">
+<span aria-hidden="true" class="menu-index">07</span>
 <span class="menu-word" data-i18n="contact">Contact</span>
 </a>
 </li>
 </ul>
 </nav>
-<div class="command" aria-live="polite">
+<div aria-live="polite" class="command">
 <span class="command-tag" data-i18n="navStatus">Selected section</span>
-<p id="menu-description" data-i18n="desc_home">Meet Alan Tokin.</p>
+<p data-i18n="desc_home" id="menu-description">Meet Alan Tokin.</p>
 <div class="command-line">
 </div>
 <p class="key-hint" data-i18n="selectHint">↑ ↓ Select · Enter Confirm</p>
-<button type="button" id="menu-confirm" class="menu-confirm" data-i18n="confirm" hidden>Open section</button>
+<button class="menu-confirm" data-i18n="confirm" hidden="" id="menu-confirm" type="button">Open section</button>
 </div>
 </section>
-<section id="view-home" class="view screen screen-home" data-route="home">
-<span class="watermark" aria-hidden="true" data-i18n="home">Home</span>
+<section class="view screen screen-home" data-route="home" id="view-home">
+<span aria-hidden="true" class="watermark" data-i18n="home">Home</span>
 <header class="screen-heading">
-<span class="chapter" aria-hidden="true">/ 01</span>
-<h1 tabindex="-1" class="screen-title" data-i18n="home">Home</h1>
+<span aria-hidden="true" class="chapter">/ 01</span>
+<h1 class="screen-title" data-i18n="home" tabindex="-1">Home</h1>
 </header>
 <div class="home-composition">
 <div class="home-copy">
 <p class="eyebrow">KBTU / 03</p>
-<h2 class="name-display">Alan<br>Tokin<span>.</span>
+<h2 class="name-display">Alan<br/>Tokin<span>.</span>
 </h2>
-<p class="lead" data-i18n="homeBody">I am a third-year Information Systems student at KBTU with an interest in software development, computer graphics and systems programming.</p>
+<p class="lead" data-i18n="homeBody">I started programming at the age of 13–14, drawn to video games, modding and the technology behind interactive worlds. What kept me going was the satisfaction of turning an idea into something that actually works.</p><p class="home-note" data-i18n="homeNote">I learned to enjoy engineering through experimentation, debugging and solving problems independently, before generative AI became a common development tool.</p>
 <div class="action-row">
 <a class="action" href="#view-projects">
-<span  data-i18n="openArchive">Open project archive</span>
+<span data-i18n="openArchive">Open project archive</span>
 </a>
 <a class="action outline" href="https://github.com/thelefault">
-<span  data-i18n="githubButton">View GitHub</span>
+<span data-i18n="githubButton">View GitHub</span>
 </a>
 </div>
 </div>
-
 </div>
 </section>
-<section id="view-profile" class="view screen screen-profile" data-route="profile">
-<span class="watermark" aria-hidden="true" data-i18n="profile">Profile</span>
+<section class="view screen screen-profile" data-route="profile" id="view-profile">
+<span aria-hidden="true" class="watermark" data-i18n="profile">Profile</span>
 <header class="screen-heading">
-<span class="chapter" aria-hidden="true">/ 02</span>
-<h1 tabindex="-1" class="screen-title" data-i18n="profile">Profile</h1>
+<span aria-hidden="true" class="chapter">/ 02</span>
+<h1 class="screen-title" data-i18n="profile" tabindex="-1">Profile</h1>
 </header>
 <div class="profile-composition">
-
 <div class="profile-copy">
 <p class="eyebrow" data-i18n="profileTag">Student / developer</p>
 <h2>Alan Tokin</h2>
-<p class="lead" data-i18n="homeBody">I am a third-year Information Systems student at KBTU with an interest in software development, computer graphics and systems programming.</p>
+<p class="lead" data-i18n="profileBody">My approach to engineering is to understand how a system works, not just how to use it. I generally prefer independent work, where I can follow an idea through from design to implementation.</p>
 <div class="rule">
 </div>
 <h3 class="eyebrow" data-i18n="professional">Professional experience</h3>
 <h3 class="experience-name">Bitlab Academy</h3>
-<p  data-i18n="experienceBody">Software development internship focused on Go (Golang).</p>
+<p data-i18n="experienceBody">I completed my first software development internship during my second year at KBTU, spending approximately two months on a Go-based learning management system at BITLAB Academy. My work focused on the backend of an educational platform.</p><a class="text-link" data-i18n="repoLink" href="https://github.com/thelefault/lms_system">View repository</a>
 <div class="rule">
 </div>
 <h3 class="eyebrow" data-i18n="future">Future plans</h3>
-<p  data-i18n="futureBody">Areas of interest for further exploration: graphics programming and systems programming.</p>
+<p data-i18n="futureBody">I would like to pursue a master’s degree and grow into a graphics or game technology engineer. Working at Nintendo is a long-term aspiration; I would also like to contribute to an ambitious virtual reality game project.</p>
 </div>
 </div>
 </section>
-<section id="view-skills" class="view screen screen-skills" data-route="skills">
-<span class="watermark" aria-hidden="true" data-i18n="skills">Skills</span>
+<section class="view screen screen-skills" data-route="skills" id="view-skills">
+<span aria-hidden="true" class="watermark" data-i18n="skills">Skills</span>
 <header class="screen-heading">
-<span class="chapter" aria-hidden="true">/ 03</span>
-<h1 tabindex="-1" class="screen-title" data-i18n="skills">Skills</h1>
+<span aria-hidden="true" class="chapter">/ 03</span>
+<h1 class="screen-title" data-i18n="skills" tabindex="-1">Skills</h1>
 </header>
 <div class="skills-composition">
 <div class="skill-focus">
 <p class="eyebrow" data-i18n="techExperience">Development experience</p>
-<div class="go-mark" aria-hidden="true">Go<span>_</span>
+<div aria-hidden="true" class="go-mark">Go<span>_</span>
 </div>
 <h2>Go / Golang</h2>
-<p class="lead" data-i18n="experienceBody">Software development internship focused on Go (Golang).</p>
+<p class="lead" data-i18n="skillsBody">My strongest documented professional experience is Go backend development. The rest of this toolkit includes academic practice, personal experiments and technologies I am actively learning.</p>
 </div>
-<div class="ability-list">
-<h2 data-i18n="techInterests">Technical interests</h2>
-<ol>
-<li>
-<span aria-hidden="true">01</span>
-<h3  data-i18n="graphics">Computer graphics</h3>
-</li>
-<li>
-<span aria-hidden="true">02</span>
-<h3  data-i18n="systems">Systems programming</h3>
-</li>
-<li>
-<span aria-hidden="true">03</span>
-<h3  data-i18n="software">Software development</h3>
-</li>
-</ol>
-<p  data-i18n="skillsBody">Development experience with Go; technical interests in computer graphics and systems programming.</p>
-</div>
+<div class="ability-list expanded-skills"><ol><li><span aria-hidden="true">01</span><div><h3 data-i18n="languageGroup">Programming languages</h3><p class="tech-values">Go · C++ · Python · Java</p><p class="minor" data-i18n="languageNote">Go — internship; Java — academic OOP; C++ and Python — continued practice.</p></div></li><li><span aria-hidden="true">02</span><div><h3 data-i18n="backendGroup">Backend and data</h3><p class="tech-values">REST API · Django · PostgreSQL · MySQL · S3 · MinIO · Keycloak</p></div></li><li><span aria-hidden="true">03</span><div><h3 data-i18n="engineeringGroup">Engineering tools</h3><p class="tech-values">Git · Linux · Docker · CMake</p></div></li><li><span aria-hidden="true">04</span><div><h3 data-i18n="webGroup">Web technologies</h3><p class="tech-values">HTML · CSS · JavaScript · Angular</p></div></li><li><span aria-hidden="true">05</span><div><h3 data-i18n="learningGroup">Currently learning / exploring</h3><p class="tech-values">OpenGL · SDL3 · C++</p></div></li></ol></div>
 </div>
 </section>
-<section id="view-projects" class="view screen screen-projects" data-route="projects">
-<span class="watermark" aria-hidden="true" data-i18n="projects">Projects</span>
+<section class="view screen screen-projects" data-route="projects" id="view-projects">
+<span aria-hidden="true" class="watermark" data-i18n="projects">Projects</span>
 <header class="screen-heading">
-<span class="chapter" aria-hidden="true">/ 04</span>
-<h1 tabindex="-1" class="screen-title" data-i18n="projects">Projects</h1>
+<span aria-hidden="true" class="chapter">/ 04</span>
+<h1 class="screen-title" data-i18n="projects" tabindex="-1">Projects</h1>
 </header>
 <div class="projects-composition">
 <div class="mission-list">
 <h2 data-i18n="projectSelect">Select a project</h2>
-<div class="project-options">
-<button type="button" data-project="archive" aria-pressed="true">
-<span aria-hidden="true">01 /</span>
-<span  data-i18n="archive">Development archive</span>
-</button>
-<button type="button" data-project="portfolio" aria-pressed="false">
-<span aria-hidden="true">02 /</span>
-<span  data-i18n="portfolioProject">This portfolio</span>
-</button>
+<div class="project-options"><button aria-pressed="true" data-project="lms" type="button"><span aria-hidden="true">01 /</span><span data-i18n="lmsTitle">Learning Management System</span></button><button aria-pressed="false" data-project="paste" type="button"><span aria-hidden="true">02 /</span><span data-i18n="pasteTitle">Pastebin — Text sharing</span></button><button aria-pressed="false" data-project="uni" type="button"><span aria-hidden="true">03 /</span><span data-i18n="uniTitle">University Student Portal</span></button><button aria-pressed="false" data-project="portfolio" type="button"><span aria-hidden="true">04 /</span><span data-i18n="portfolioProject">This portfolio</span></button></div>
+<p data-i18n="projectsBody">Selected internship, university and personal projects. Each entry describes its purpose and technical focus.</p>
 </div>
-<p  data-i18n="projectsBody">Explore my software development projects and source code on GitHub.</p>
-</div>
-<div class="project-preview" aria-label="Project preview" data-i18n-aria="projectPreview">
-<article data-project-detail="archive">
-<div class="archive-visual" aria-hidden="true">
-<span>git<span class="cyan">://</span>
-</span>
-<i>
-</i>
-<b>&lt;/&gt;</b>
-</div>
-<h2  data-i18n="archive">Development archive</h2>
-<p  data-i18n="archiveDesc">Explore public development work and repositories on GitHub.</p>
-<a class="action" href="https://github.com/thelefault">
-<span  data-i18n="githubButton">View GitHub</span>
-</a>
-</article>
-<article data-project-detail="portfolio">
+<div aria-label="Project preview" class="project-preview" data-i18n-aria="projectPreview"><article data-project-detail="lms"><div aria-hidden="true" class="archive-visual project-mark"><span>LMS<span class="cyan">_</span></span><i></i><b>&lt;/&gt;</b></div><h2 data-i18n="lmsTitle">Learning Management System</h2><p data-i18n="lmsDesc">A roughly two-month internship project for BITLAB Academy. The broader platform concept includes video lessons, course purchases and comments. The documented Go service handles courses, chapters and lessons, with authorization and database migrations. Its architecture separates user identity and file storage from the main service. Purchases and comments are platform goals, not confirmed features of this repository.</p><p class="tech-strip">Go / PostgreSQL / Keycloak / MinIO / Docker / Swagger</p><a class="action" data-i18n="repoLink" href="https://github.com/thelefault/lms_system">View repository</a></article><article data-project-detail="paste"><div aria-hidden="true" class="archive-visual project-mark"><span>API<span class="cyan">_</span></span><i></i><b>&lt;/&gt;</b></div><h2 data-i18n="pasteTitle">Pastebin — Text sharing</h2><p data-i18n="pasteDesc">My personal backend learning project for sharing text snippets. It explores HTTP APIs, authentication and persistent storage. The intended architecture separates snippet metadata from text stored in S3-compatible object storage. The project is a learning prototype, not a production service.</p><p class="tech-strip">Go / REST API / S3</p><a class="action" data-i18n="repoLink" href="https://github.com/thelefault/Pastebin">View repository</a></article><article data-project-detail="uni"><div aria-hidden="true" class="archive-visual project-mark"><span>OOP<span class="cyan">_</span></span><i></i><b>&lt;/&gt;</b></div><h2 data-i18n="uniTitle">University Student Portal</h2><p data-i18n="uniDesc">A final group project for the Object-Oriented Programming course, written in Java. Its purpose was to model a university-related application using classes and objects, organize responsibilities and practice maintaining a larger shared codebase.</p><p class="tech-strip">Java / OOP / Git</p><a class="action" data-i18n="repoLink" href="https://github.com/thelefault/OOP_UniSystem">View repository</a></article><article data-project-detail="portfolio">
 <figure class="project-shot">
-<img src="assets/previous-prototype.png" alt="Screenshot of the earlier prototype, before the navigation redesign." data-i18n-alt="prototypeCaption" width="1440" height="1000">
+<img alt="Screenshot of the earlier prototype, before the navigation redesign." data-i18n-alt="prototypeCaption" height="1000" src="assets/previous-prototype.png" width="1440"/>
 <figcaption data-i18n="prototypeCaption">Screenshot of the earlier prototype, before the navigation redesign.</figcaption>
 </figure>
-<h2  data-i18n="portfolioProject">This portfolio</h2>
-<p  data-i18n="portfolioDesc">A multilingual university portfolio built with HTML, CSS and vanilla JavaScript through an AI-assisted workflow.</p>
+<h2 data-i18n="portfolioProject">This portfolio</h2>
+<p data-i18n="portfolioDesc">An academic portfolio that turns a conventional website into a game-inspired menu. It uses independent client-side views, keyboard and touch navigation, three-language localization and original CSS/SVG motion. The development process includes requirements, UML and documented AI-assisted iterations.</p>
 <p class="tech-strip">HTML / CSS / JavaScript</p>
 <p class="minor" data-i18n="projectSourceNote">Individual repository URL has not been confirmed; the link opens the GitHub profile.</p>
 <a class="action" href="https://github.com/thelefault">
-<span  data-i18n="githubButton">View GitHub</span>
+<span data-i18n="githubButton">View GitHub</span>
 </a>
-</article>
-</div>
+</article></div>
 </div>
 </section>
-<section id="view-education" class="view screen screen-education" data-route="education">
-<span class="watermark" aria-hidden="true" data-i18n="education">Education</span>
+<section class="view screen screen-education" data-route="education" id="view-education">
+<span aria-hidden="true" class="watermark" data-i18n="education">Education</span>
 <header class="screen-heading">
-<span class="chapter" aria-hidden="true">/ 05</span>
-<h1 tabindex="-1" class="screen-title" data-i18n="education">Education</h1>
+<span aria-hidden="true" class="chapter">/ 05</span>
+<h1 class="screen-title" data-i18n="education" tabindex="-1">Education</h1>
 </header>
 <div class="education-composition">
-<div class="year-art" aria-hidden="true">03<span>/</span>
+<div aria-hidden="true" class="year-art">03<span>/</span>
 </div>
 <ol class="timeline">
 <li>
 <p class="eyebrow" data-i18n="studyNow">Current studies</p>
 <h2>KBTU</h2>
 <p class="lead" data-i18n="educationTitle">Kazakh-British Technical University</p>
-<p  data-i18n="educationBody">Information Systems · Year 3</p>
+<p data-i18n="educationBody">Information Systems · Year 3</p>
 </li>
 <li>
 <p class="eyebrow" data-i18n="coursework">Coursework</p>
-<p  data-i18n="courseworkBody">Academic field: Information Systems.</p>
-</li>
+<p data-i18n="courseworkBody">My degree connects software development with the design and operation of information systems. Academic practice includes object-oriented programming, demonstrated by the University Student Portal group project.</p>
+<p class="minor" data-i18n="educationNote">I complement university studies with independent development, using personal projects to explore how software components interact in practice.</p></li>
 </ol>
 </div>
 </section>
-<section id="view-interests" class="view screen screen-interests" data-route="interests">
-<span class="watermark" aria-hidden="true" data-i18n="interests">Interests</span>
+<section class="view screen screen-interests" data-route="interests" id="view-interests">
+<span aria-hidden="true" class="watermark" data-i18n="interests">Interests</span>
 <header class="screen-heading">
-<span class="chapter" aria-hidden="true">/ 06</span>
-<h1 tabindex="-1" class="screen-title" data-i18n="interests">Interests</h1>
+<span aria-hidden="true" class="chapter">/ 06</span>
+<h1 class="screen-title" data-i18n="interests" tabindex="-1">Interests</h1>
 </header>
 <div class="interests-composition">
-<div class="graphics-art" aria-hidden="true">
-<svg viewBox="0 0 400 400">
+<div aria-hidden="true" class="graphics-art">
+<svg viewbox="0 0 400 400">
 <g fill="none" stroke="currentColor" stroke-width="1.5">
-<circle cx="200" cy="200" r="142"/>
-<ellipse cx="200" cy="200" rx="70" ry="142"/>
-<ellipse cx="200" cy="200" rx="142" ry="70"/>
-<ellipse cx="200" cy="200" rx="142" ry="70" transform="rotate(45 200 200)"/>
-<ellipse cx="200" cy="200" rx="142" ry="70" transform="rotate(-45 200 200)"/>
-<path d="M0 200H400M200 0V400M59 59 341 341M341 59 59 341" stroke-dasharray="5 8"/>
+<circle cx="200" cy="200" r="142"></circle>
+<ellipse cx="200" cy="200" rx="70" ry="142"></ellipse>
+<ellipse cx="200" cy="200" rx="142" ry="70"></ellipse>
+<ellipse cx="200" cy="200" rx="142" ry="70" transform="rotate(45 200 200)"></ellipse>
+<ellipse cx="200" cy="200" rx="142" ry="70" transform="rotate(-45 200 200)"></ellipse>
+<path d="M0 200H400M200 0V400M59 59 341 341M341 59 59 341" stroke-dasharray="5 8"></path>
 </g>
 </svg>
 <span>XYZ / 03</span>
@@ -284,25 +240,22 @@
 <div class="interest-copy">
 <h2 class="editorial" data-i18n="graphics">Computer graphics</h2>
 <h2 class="editorial second" data-i18n="systems">Systems programming</h2>
-<p class="lead" data-i18n="interestsBody">I am interested in graphics programming, computer graphics and software engineering.</p>
-<div class="rule">
-</div>
-<h3 class="eyebrow" data-i18n="achievements">Achievements</h3>
-<p  data-i18n="achievementsBody">Public development work can be explored through my GitHub profile.</p>
-<a class="text-link" href="https://github.com/thelefault">
-<span  data-i18n="githubButton">View GitHub</span>
-</a>
+<p class="lead" data-i18n="interestsBody">Games first made me curious about how images are produced in real time. I want to understand the connection between mathematical models, rendering, hardware and the final interactive experience.</p>
+<div class="rule"></div><p data-i18n="systemsNote">Systems programming interests me because it reveals the layers underneath an application and the trade-offs involved in performance and resource management.</p><div class="rule"></div>
+<h3 class="eyebrow" data-i18n="musicTitle">Music</h3>
+<p data-i18n="musicBody">Outside software development, music is my main creative interest. I enjoy exploring how musical ideas develop into a coherent composition.</p>
+
 </div>
 </div>
 </section>
-<section id="view-contact" class="view screen screen-contact" data-route="contact">
-<span class="watermark" aria-hidden="true" data-i18n="contact">Contact</span>
+<section class="view screen screen-contact" data-route="contact" id="view-contact">
+<span aria-hidden="true" class="watermark" data-i18n="contact">Contact</span>
 <header class="screen-heading">
-<span class="chapter" aria-hidden="true">/ 07</span>
-<h1 tabindex="-1" class="screen-title" data-i18n="contact">Contact</h1>
+<span aria-hidden="true" class="chapter">/ 07</span>
+<h1 class="screen-title" data-i18n="contact" tabindex="-1">Contact</h1>
 </header>
 <div class="contact-composition">
-<div class="signal" aria-hidden="true">
+<div aria-hidden="true" class="signal">
 <span>@</span>
 <i>
 </i>
@@ -310,20 +263,20 @@
 </b>
 </div>
 <div class="contact-copy">
-<p class="lead" data-i18n="contactIntro">For academic or professional communication, use the institutional email or GitHub profile.</p>
+<p class="lead" data-i18n="contactIntro">For academic questions, project discussions or professional opportunities, contact me via university email. My public code and development history are available on GitHub.</p>
 <p class="eyebrow" data-i18n="emailLabel">University email</p>
-<a href="mailto:a_tokin@kbtu.kz" class="address">a_tokin@kbtu.kz</a>
+<a class="address" href="mailto:a_tokin@kbtu.kz">a_tokin@kbtu.kz</a>
 <p class="eyebrow">GitHub</p>
-<a href="https://github.com/thelefault" class="address">@thelefault</a>
+<a class="address" href="https://github.com/thelefault">@thelefault</a>
 <div class="rule">
 </div>
 <h2 class="eyebrow" data-i18n="privacy">Privacy</h2>
 <p class="minor" data-i18n="privacyBody">This portfolio does not use analytics, account registration or contact forms. Your language preference may be stored locally in your browser. External links and hosting services may process data under their own privacy policies.</p>
-</div>
+<div class="rule"></div><p class="minor design-credit" data-i18n="designCredit">UI design inspired by Persona 3 Reload (ATLUS). Independent academic project; not affiliated with ATLUS.</p></div>
 </div>
 </section>
 </main>
-<div class="screen-footer" id="screen-footer" hidden>
+<div class="screen-footer" hidden="" id="screen-footer">
 <span>ALAN TOKIN / KBTU</span>
 <span data-i18n="backHint">Esc / Back to menu</span>
 </div>
