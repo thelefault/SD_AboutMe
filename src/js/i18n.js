@@ -1,42 +1,18 @@
-import { content } from './content.js';
-import { DEFAULT_LOCALE, isLocale, readLocale, saveLocale } from './preferences.js';
-
-export function initLocalization() {
-  const selector = document.getElementById('locale');
-  const control = document.getElementById('locale-control');
-  const description = document.querySelector('meta[name="description"]');
-  if (!selector || !control || !description) return;
-  const textNodes = [...document.querySelectorAll('[data-i18n]')];
-  const ariaNodes = [...document.querySelectorAll('[data-i18n-aria]')];
-  const keys = new Set([...Object.keys(content.en), ...textNodes.map(n => n.dataset.i18n), ...ariaNodes.map(n => n.dataset.i18nAria)]);
-  function valid(locale) {
-    return isLocale(locale) && [...keys].every(key => typeof content[locale]?.[key] === 'string' && content[locale][key].trim());
+import {content} from './content.js';
+import {DEFAULT_LOCALE,isLocale,readLocale,saveLocale} from './preferences.js';
+export function initLocalization(){
+ const select=document.getElementById('locale'), control=document.getElementById('locale-control');
+ function apply(requested,persist=false){
+  const locale=isLocale(requested)?requested:DEFAULT_LOCALE;
+  const dictionary=content[locale];
+  for(const node of document.querySelectorAll('[data-i18n]')){const value=dictionary[node.dataset.i18n]??content.en[node.dataset.i18n];if(typeof value==='string')node.textContent=value;}
+  for(const [attribute,key] of [['aria-label','i18nAria'],['alt','i18nAlt']]){
+   for(const node of document.querySelectorAll(key==='i18nAria'?'[data-i18n-aria]':'[data-i18n-alt]')){const value=dictionary[node.dataset[key]]??content.en[node.dataset[key]];if(typeof value==='string')node.setAttribute(attribute,value);}
   }
-  function apply(requested, persist = false) {
-    const locale = valid(requested) ? requested : DEFAULT_LOCALE;
-    if (!valid(locale)) return false;
-    const dictionary = content[locale];
-    // Capture the visible section before translation reflow; keep anchors and focus intact.
-    const sections = [...document.querySelectorAll('main section[id]')];
-    const active = sections.filter(n => n.getBoundingClientRect().bottom > 0 && n.getBoundingClientRect().top < window.innerHeight)
-      .sort((a,b) => Math.abs(a.getBoundingClientRect().top) - Math.abs(b.getBoundingClientRect().top))[0];
-    const previousTop = active?.getBoundingClientRect().top;
-    for (const node of textNodes) node.textContent = dictionary[node.dataset.i18n];
-    for (const node of ariaNodes) node.setAttribute('aria-label', dictionary[node.dataset.i18nAria]);
-    document.documentElement.lang = locale;
-    document.title = dictionary.pageTitle;
-    description.content = dictionary.metaDescription;
-    selector.value = locale;
-    if (persist) {
-      saveLocale(locale);
-      if (active && previousTop !== undefined) {
-        const delta = active.getBoundingClientRect().top - previousTop;
-        if (Math.abs(delta) > 1) window.scrollBy({top: delta, behavior: 'instant'});
-      }
-    }
-    return true;
-  }
-  if (!apply(readLocale())) return;
-  selector.addEventListener('change', () => apply(selector.value, true));
-  control.hidden = false;
+  document.documentElement.lang=locale; document.title=dictionary.pageTitle;
+  document.querySelector('meta[name="description"]').content=dictionary.metaDescription;
+  select.value=locale; if(persist)saveLocale(locale);
+  document.dispatchEvent(new CustomEvent('portfolio:locale',{detail:locale}));
+ }
+ apply(readLocale()); select.addEventListener('change',()=>apply(select.value,true));control.hidden=false;
 }
