@@ -34,7 +34,7 @@ function initWater() {
         let vertex, fragment;
         try {
             gl = canvas.getContext('webgl', {
-                alpha: true, premultipliedAlpha: false, antialias: false,
+                alpha: true, premultipliedAlpha: true, antialias: false,
                 depth: false, stencil: false, preserveDrawingBuffer: false,
                 powerPreference: 'low-power', failIfMajorPerformanceCaveat: true
             });

@@ -62,5 +62,6 @@ void main() {
     float depth = smoothstep(0.23, 1.0, uv.y);
     depth *= depth;
     float alpha = depth * intensity * (0.75 + 0.25 * sin(p.x * 0.35 + p.y * 0.4 + t));
-    gl_FragColor = vec4(0.55, 0.94, 1.0, alpha);
+    vec3 color = vec3(0.55, 0.94, 1.0);
+    gl_FragColor = vec4(color * alpha, alpha);
 }`;
