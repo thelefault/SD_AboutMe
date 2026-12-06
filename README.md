@@ -35,3 +35,10 @@ The site publishes the student-confirmed name, institutional email, KBTU overvie
 ## Reference-based refinement
 
 The visual and interaction refinements are described in `docs/04_reference_adaptation.md`. `cinematic.css`, `motion.js`, `touch-menu.js` and the original `surface-light.svg` add independent menu/transition effects. No source or assets from the reference archive are redistributed.
+
+## Website preview
+<p align="center">
+  <img src="./assets/website_preview.png"
+       width="700"
+       alt="Persona 5 Calling Card">
+</p>
