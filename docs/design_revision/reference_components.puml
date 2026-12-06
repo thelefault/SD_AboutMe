@@ -1,0 +1,27 @@
+@startuml
+skinparam componentStyle rectangle
+component "index.html\nSemantic views" as HTML
+component "styles.css + cinematic.css\nVisual presentation" as CSS
+artifact "surface-light.svg\nOriginal decoration" as SVG
+component "app.js\nInitialization" as APP
+component "navigation.js\nHash router and selection" as NAV
+component "motion.js\nTransition effects" as MOT
+component "touch-menu.js\nMenu gestures" as TOUCH
+component "i18n.js\nLocalization" as I18N
+component "content.js\nTranslation dictionary" as DATA
+component "preferences.js" as PREF
+component "projects.js" as PROJ
+storage "localStorage" as STORE
+HTML --> CSS
+CSS --> SVG
+HTML --> APP
+APP --> NAV
+APP --> I18N
+APP --> PROJ
+NAV --> MOT
+NAV --> TOUCH
+NAV --> DATA
+I18N --> DATA
+I18N --> PREF
+PREF --> STORE
+@enduml

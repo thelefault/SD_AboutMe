@@ -1,0 +1,11 @@
+flowchart TD
+  M[Main menu #/menu] --> H[Home: introduction]
+  M --> P[Profile: experience and future plans]
+  M --> S[Skills: Go and technical interests]
+  M --> J[Projects: archive and portfolio preview]
+  M --> E[Education: university and coursework]
+  M --> I[Interests: interests and development work]
+  M --> C[Contact: email GitHub privacy]
+  H --> J
+  H & P & S & J & E & I & C -->|Main menu / Escape| M
+  L[Language selector on all views] -.-> M

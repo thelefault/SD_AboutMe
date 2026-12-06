@@ -18,3 +18,7 @@ node --input-type=module --check < src/js/app.js
 ```
 
 Repeat syntax check for each JS module. Node is optional for development checks, not required for runtime. Browser verification is separate from syntax checking.
+
+## Reference iteration
+
+See `docs/04_reference_adaptation.md`. Preserve the separate cinematic CSS, motion and touch modules; retain reduced-motion support and native link navigation. Do not copy reference-repository assets or source without verified permission.

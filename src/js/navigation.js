@@ -1,9 +1,13 @@
 import {content} from './content.js';
+import {createRouteMotion} from './motion.js';
+import {bindTouchMenu} from './touch-menu.js';
 export function initNavigation(){
  const views=[...document.querySelectorAll('[data-route]')];
  const links=[...document.querySelectorAll('[data-menu-item]')];
  const back=document.getElementById('back-control'), footer=document.getElementById('screen-footer');
  const description=document.getElementById('menu-description');
+ const confirm=document.getElementById('menu-confirm');
+ const playMotion=createRouteMotion();
  const routes=new Set(views.map(view=>view.dataset.route));
  let active='menu', selected=0;
  function routeFromHash(){const match=location.hash.match(/^#(?:\/|view-)([a-z]+)$/);return match&&routes.has(match[1])?match[1]:'menu';}
@@ -19,6 +23,7 @@ export function initNavigation(){
   if(previous!=='menu'&&next==='menu'){const i=links.findIndex(l=>l.dataset.routeLink===previous);if(i>=0)selectMenu(i);}
   for(const view of views)view.hidden=view.dataset.route!==active;
   back.hidden=footer.hidden=active==='menu';
+  if(previous!==active)playMotion(active);
   window.scrollTo(0,0);
   if(focus){if(active==='menu')links[selected].focus({preventScroll:true});else document.querySelector(`[data-route="${active}"] h1`)?.focus({preventScroll:true});}
  }
@@ -26,6 +31,8 @@ export function initNavigation(){
   const route=link.getAttribute('href').slice(6);if(routes.has(route))link.href='#/'+route;
  }
  links.forEach((link,i)=>{link.addEventListener('pointerenter',()=>selectMenu(i));link.addEventListener('focus',()=>selectMenu(i));link.addEventListener('click',()=>selectMenu(i));});
+ bindTouchMenu(document.querySelector('.game-menu'),links,selectMenu,()=>selected);
+ confirm.hidden=false;confirm.addEventListener('click',()=>links[selected].click());
  window.addEventListener('hashchange',()=>{if(location.hash==='#main')return;render(true);});
  document.addEventListener('keydown',event=>{
   if(event.altKey||event.ctrlKey||event.metaKey||event.shiftKey||event.defaultPrevented)return;

@@ -21,3 +21,10 @@
 body{isolation:isolate}.js .project-options{display:grid}html:not(.js) .project-options{display:none}html:not(.js) .command{display:none}
 
 .menu-index{text-shadow:none}.menu-item:is(.is-selected,:hover,:focus-visible){text-shadow:2px 2px #080808}.avatar-caption{bottom:11%}.screen-heading h1:focus:not(:focus-visible){outline:none}
+
+/* Avatar-free interface revision */
+.home-composition,.profile-composition{grid-template-columns:minmax(0,1fr)}
+.home-copy,.profile-copy{max-width: min(100%,58rem);width:100%;margin-inline:auto}
+.profile-copy{padding-block:1rem}
+.giant-type{opacity:.86}
+@media(max-width:650px){.home-copy,.profile-copy{max-width:100%}.game-menu{margin-left:15%;width:85%}}

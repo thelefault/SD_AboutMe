@@ -1,0 +1,30 @@
+@startuml
+skinparam componentStyle rectangle
+actor Visitor
+component "Semantic views\nindex.html" as HTML
+component "CSS atmosphere and layouts\nstyles.css" as CSS
+component "Initialization\napp.js" as App
+component "Hash router and menu\nnavigation.js" as Nav
+component "Project selection\nprojects.js" as Projects
+component "Localization\ni18n.js" as I18n
+component "Locale dictionary\ncontent.js" as Content
+component "Preference adapter\npreferences.js" as Pref
+component "Local original assets" as Assets
+component "Browser location.hash\nand history" as History
+database "Browser localStorage" as Storage
+Visitor --> HTML
+HTML --> CSS
+HTML --> App
+HTML --> Assets
+App --> Nav
+App --> Projects
+App --> I18n
+Nav --> HTML
+Nav --> History
+Nav --> Content
+Projects --> HTML
+I18n --> HTML
+I18n --> Content
+I18n --> Pref
+Pref --> Storage
+@enduml

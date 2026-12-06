@@ -1,0 +1,26 @@
+@startuml
+left to right direction
+actor Visitor
+rectangle "Routed personal portfolio" {
+ usecase "Choose destination" as Choose
+ usecase "View introduction / profile" as Profile
+ usecase "Explore skills / interests" as Skills
+ usecase "Browse project archive" as Project
+ usecase "Select project preview" as Preview
+ usecase "View education / coursework" as Education
+ usecase "Read contact and privacy" as Contact
+ usecase "Switch language" as Lang
+ usecase "Restore language preference" as Pref
+ usecase "Return to main menu" as Back
+}
+Visitor --> Choose
+Visitor --> Profile
+Visitor --> Skills
+Visitor --> Project
+Visitor --> Education
+Visitor --> Contact
+Visitor --> Lang
+Visitor --> Back
+Preview ..> Project : <<extend>>
+Pref ..> Lang : <<extend>>
+@enduml
