@@ -4,7 +4,7 @@
 <p align="center">
   <img src="./assets/website_preview.png"
        width="700"
-       alt="Persona 5 Calling Card">
+       alt="Preview">
 </p>
 
 Software Engineering TSIS #01. Revised prototype with original blue JRPG-inspired menu typography and dedicated screens, multilingual localization, and a lightweight static architecture. Pending student verification and teacher review.
