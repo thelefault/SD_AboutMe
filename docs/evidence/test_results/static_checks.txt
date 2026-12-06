@@ -1,0 +1,11 @@
+Archive SHA-256: 943a9757821a61aca91756db85bad9a175c6df749bf2a8b794b2c388a6364ff6
+Actual syntax checks only (not browser execution):
+app.js: exit 0
+content.js: exit 0
+i18n.js: exit 0
+motion.js: exit 0
+navigation.js: exit 0
+preferences.js: exit 0
+projects.js: exit 0
+touch-menu.js: exit 0
+portfolio.spec.js: exit 0

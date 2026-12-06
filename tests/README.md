@@ -1,0 +1,3 @@
+# Optional browser regression tests
+
+No production dependencies added. Run the server in one terminal: `python -m http.server 8000 --directory src`. In another terminal at repository root run `npm install --no-save --package-lock=false @playwright/test`, `npx playwright install chromium`, then `npx playwright test tests/portfolio.spec.js`. Do not commit node_modules or generated temporary package metadata. Store genuine output in docs/evidence/test_results. Suite checks a subset of T6, not all requirements; visual readability, external links, browser compatibility and independent user testing still need manual evidence. The suite has not been executed here.
