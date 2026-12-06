@@ -1,0 +1,30 @@
+@startuml
+skinparam componentStyle rectangle
+actor Visitor
+node "Browser" {
+  component "Semantic page / index.html" as Page
+  component "Responsive styles / css/styles.css" as CSS
+  component "Bootstrap / js/app.js" as App
+  component "Navigation / js/navigation.js" as Nav
+  component "Localization / js/i18n.js" as I18n
+  component "Public content dictionary / js/content.js" as Content
+  component "Preference adapter / js/preferences.js" as Pref
+  database "localStorage (locale only)" as Store
+  Visitor --> Page
+  Page ..> CSS : stylesheet
+  Page ..> App : deferred scripts
+  App ..> Nav : initialize
+  App ..> I18n : initialize / select locale
+  Nav --> Page : menu state / anchors
+  I18n --> Page : localized text, labels, metadata
+  I18n ..> Content : read approved strings
+  I18n ..> Pref : read / save locale
+  Pref --> Store : guarded access
+}
+node "InfinityFree static HTTPS hosting" as Host
+cloud "GitHub" as GitHub
+cloud "Local email client" as Mail
+Page ..> Host : static asset requests
+Page ..> GitHub : user-initiated link
+Page ..> Mail : mailto link
+@enduml

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="1790" viewBox="0 0 375 1790"><title>Mobile low-fidelity portfolio wireframe</title><desc>Full scrolling document schematic, not implemented UI.</desc>
+<rect x="0" y="0" width="375" height="1790" rx="0" fill="#f4f4f5" stroke="none"/>
+<rect x="12" y="12" width="351" height="55" rx="5" fill="#fff" stroke="#a1a1aa"/>
+<text x="24" y="35" font-family="sans-serif" font-size="15" font-weight="600" fill="#27272a">A. TOKIN</text>
+<text x="24" y="52" font-family="sans-serif" font-size="11" font-weight="400" fill="#27272a">Portfolio</text>
+<rect x="135" y="23" width="124" height="32" rx="5" fill="#fff" stroke="#a1a1aa"/>
+<text x="145" y="43" font-family="sans-serif" font-size="12" font-weight="400" fill="#27272a">English  ▾</text>
+<rect x="267" y="23" width="84" height="32" rx="5" fill="#fff" stroke="#a1a1aa"/>
+<text x="280" y="43" font-family="sans-serif" font-size="12" font-weight="400" fill="#27272a">Menu  −</text>
+<rect x="12" y="77" width="351" height="168" rx="5" fill="#fff" stroke="#a1a1aa"/>
+<text x="24" y="97" font-family="sans-serif" font-size="10" font-weight="600" fill="#27272a">NAVIGATION / expanded</text>
+<text x="24" y="119" font-family="sans-serif" font-size="12" font-weight="400" fill="#27272a">01  Home</text>
+<text x="24" y="141" font-family="sans-serif" font-size="12" font-weight="400" fill="#27272a">02  Education</text>
+<text x="24" y="163" font-family="sans-serif" font-size="12" font-weight="400" fill="#27272a">03  Experience</text>
+<text x="24" y="185" font-family="sans-serif" font-size="12" font-weight="400" fill="#27272a">04  Projects</text>
+<text x="24" y="207" font-family="sans-serif" font-size="12" font-weight="400" fill="#27272a">05  Skills</text>
+<text x="24" y="229" font-family="sans-serif" font-size="12" font-weight="400" fill="#27272a">06  Coursework</text>
+<text x="194" y="119" font-family="sans-serif" font-size="12" font-weight="400" fill="#27272a">07  Interests</text>
+<text x="194" y="141" font-family="sans-serif" font-size="12" font-weight="400" fill="#27272a">08  Achievements</text>
+<text x="194" y="163" font-family="sans-serif" font-size="12" font-weight="400" fill="#27272a">09  Future plans</text>
+<text x="194" y="185" font-family="sans-serif" font-size="12" font-weight="400" fill="#27272a">10  Contact</text>
+<text x="194" y="207" font-family="sans-serif" font-size="12" font-weight="400" fill="#27272a">11  Privacy</text>
+<rect x="12" y="257" width="351" height="170" rx="5" fill="#fff" stroke="#a1a1aa"/>
+<text x="24" y="280" font-family="sans-serif" font-size="12" font-weight="600" fill="#27272a">01 / HOME</text>
+<text x="24" y="303" font-family="sans-serif" font-size="11" font-weight="400" fill="#27272a">Introduction / third-year IS student</text>
+<rect x="24" y="316" width="305" height="5" rx="2" fill="#d4d4d8" stroke="#d4d4d8"/>
+<rect x="24" y="328" width="252" height="5" rx="2" fill="#d4d4d8" stroke="#d4d4d8"/>
+<rect x="24" y="344" width="145" height="28" rx="5" fill="#fff" stroke="#a1a1aa"/>
+<text x="34" y="362" font-family="sans-serif" font-size="11" font-weight="400" fill="#27272a">View GitHub</text>
+<rect x="180" y="344" width="159" height="28" rx="5" fill="#fff" stroke="#a1a1aa"/>
+<text x="190" y="362" font-family="sans-serif" font-size="11" font-weight="400" fill="#27272a">Send email</text>
+<text x="24" y="400" font-family="sans-serif" font-size="10" font-weight="400" fill="#27272a">Original grid motif (decorative)</text>
+<rect x="12" y="437" width="351" height="119" rx="5" fill="#fff" stroke="#a1a1aa"/>
+<text x="24" y="460" font-family="sans-serif" font-size="12" font-weight="600" fill="#27272a">02 / EDUCATION</text>
+<text x="24" y="483" font-family="sans-serif" font-size="11" font-weight="400" fill="#27272a">KBTU / major / previous school</text>
+<rect x="24" y="496" width="305" height="5" rx="2" fill="#d4d4d8" stroke="#d4d4d8"/>
+<rect x="24" y="508" width="252" height="5" rx="2" fill="#d4d4d8" stroke="#d4d4d8"/>
+<rect x="12" y="566" width="351" height="119" rx="5" fill="#fff" stroke="#a1a1aa"/>
+<text x="24" y="589" font-family="sans-serif" font-size="12" font-weight="600" fill="#27272a">03 / EXPERIENCE</text>
+<text x="24" y="612" font-family="sans-serif" font-size="11" font-weight="400" fill="#27272a">Bitlab Academy / Go internship</text>
+<rect x="24" y="625" width="305" height="5" rx="2" fill="#d4d4d8" stroke="#d4d4d8"/>
+<rect x="24" y="637" width="252" height="5" rx="2" fill="#d4d4d8" stroke="#d4d4d8"/>
+<rect x="12" y="695" width="351" height="119" rx="5" fill="#fff" stroke="#a1a1aa"/>
+<text x="24" y="718" font-family="sans-serif" font-size="12" font-weight="600" fill="#27272a">04 / PROJECTS</text>
+<text x="24" y="741" font-family="sans-serif" font-size="11" font-weight="400" fill="#27272a">Approved project summaries / GitHub</text>
+<rect x="24" y="754" width="305" height="5" rx="2" fill="#d4d4d8" stroke="#d4d4d8"/>
+<rect x="24" y="766" width="252" height="5" rx="2" fill="#d4d4d8" stroke="#d4d4d8"/>
+<text x="24" y="794" font-family="sans-serif" font-size="11" font-weight="600" fill="#27272a">[GitHub link]</text>
+<rect x="12" y="824" width="351" height="119" rx="5" fill="#fff" stroke="#a1a1aa"/>
+<text x="24" y="847" font-family="sans-serif" font-size="12" font-weight="600" fill="#27272a">05 / SKILLS</text>
+<text x="24" y="870" font-family="sans-serif" font-size="11" font-weight="400" fill="#27272a">Programming and technical interests</text>
+<rect x="24" y="883" width="305" height="5" rx="2" fill="#d4d4d8" stroke="#d4d4d8"/>
+<rect x="24" y="895" width="252" height="5" rx="2" fill="#d4d4d8" stroke="#d4d4d8"/>
+<rect x="12" y="953" width="351" height="119" rx="5" fill="#fff" stroke="#a1a1aa"/>
+<text x="24" y="976" font-family="sans-serif" font-size="12" font-weight="600" fill="#27272a">06 / COURSEWORK</text>
+<text x="24" y="999" font-family="sans-serif" font-size="11" font-weight="400" fill="#27272a">Completed subjects / learning outcomes</text>
+<rect x="24" y="1012" width="305" height="5" rx="2" fill="#d4d4d8" stroke="#d4d4d8"/>
+<rect x="24" y="1024" width="252" height="5" rx="2" fill="#d4d4d8" stroke="#d4d4d8"/>
+<rect x="12" y="1082" width="351" height="119" rx="5" fill="#fff" stroke="#a1a1aa"/>
+<text x="24" y="1105" font-family="sans-serif" font-size="12" font-weight="600" fill="#27272a">07 / INTERESTS</text>
+<text x="24" y="1128" font-family="sans-serif" font-size="11" font-weight="400" fill="#27272a">Graphics / games / hobbies</text>
+<rect x="24" y="1141" width="305" height="5" rx="2" fill="#d4d4d8" stroke="#d4d4d8"/>
+<rect x="24" y="1153" width="252" height="5" rx="2" fill="#d4d4d8" stroke="#d4d4d8"/>
+<rect x="12" y="1211" width="351" height="119" rx="5" fill="#fff" stroke="#a1a1aa"/>
+<text x="24" y="1234" font-family="sans-serif" font-size="12" font-weight="600" fill="#27272a">08 / ACHIEVEMENTS</text>
+<text x="24" y="1257" font-family="sans-serif" font-size="11" font-weight="400" fill="#27272a">Verified independent activities</text>
+<rect x="24" y="1270" width="305" height="5" rx="2" fill="#d4d4d8" stroke="#d4d4d8"/>
+<rect x="24" y="1282" width="252" height="5" rx="2" fill="#d4d4d8" stroke="#d4d4d8"/>
+<rect x="12" y="1340" width="351" height="119" rx="5" fill="#fff" stroke="#a1a1aa"/>
+<text x="24" y="1363" font-family="sans-serif" font-size="12" font-weight="600" fill="#27272a">09 / FUTURE PLANS</text>
+<text x="24" y="1386" font-family="sans-serif" font-size="11" font-weight="400" fill="#27272a">Academic and career direction</text>
+<rect x="24" y="1399" width="305" height="5" rx="2" fill="#d4d4d8" stroke="#d4d4d8"/>
+<rect x="24" y="1411" width="252" height="5" rx="2" fill="#d4d4d8" stroke="#d4d4d8"/>
+<rect x="12" y="1469" width="351" height="119" rx="5" fill="#fff" stroke="#a1a1aa"/>
+<text x="24" y="1492" font-family="sans-serif" font-size="12" font-weight="600" fill="#27272a">10 / CONTACT</text>
+<text x="24" y="1515" font-family="sans-serif" font-size="11" font-weight="400" fill="#27272a">Institutional email / GitHub</text>
+<rect x="24" y="1528" width="305" height="5" rx="2" fill="#d4d4d8" stroke="#d4d4d8"/>
+<rect x="24" y="1540" width="252" height="5" rx="2" fill="#d4d4d8" stroke="#d4d4d8"/>
+<text x="24" y="1568" font-family="sans-serif" font-size="11" font-weight="600" fill="#27272a">[Email]    [GitHub]</text>
+<rect x="12" y="1598" width="351" height="119" rx="5" fill="#fff" stroke="#a1a1aa"/>
+<text x="24" y="1621" font-family="sans-serif" font-size="12" font-weight="600" fill="#27272a">11 / PRIVACY</text>
+<text x="24" y="1644" font-family="sans-serif" font-size="11" font-weight="400" fill="#27272a">Local language preference / external links</text>
+<rect x="24" y="1657" width="305" height="5" rx="2" fill="#d4d4d8" stroke="#d4d4d8"/>
+<rect x="24" y="1669" width="252" height="5" rx="2" fill="#d4d4d8" stroke="#d4d4d8"/>
+<text x="24" y="1742" font-family="sans-serif" font-size="11" font-weight="400" fill="#27272a">Footer / privacy anchor</text>
+</svg>

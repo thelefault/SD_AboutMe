@@ -1,0 +1,31 @@
+@startuml
+left to right direction
+skinparam packageStyle rectangle
+actor Visitor
+rectangle "Public portfolio website" {
+  usecase "Read introduction" as U1
+  usecase "Explore education and coursework" as U2
+  usecase "Explore experience, projects and skills" as U3
+  usecase "Read interests, achievements and plans" as U4
+  usecase "Navigate to a section" as U5
+  usecase "Select language" as U6
+  usecase "Restore saved language" as U7
+  usecase "Read contact and privacy information" as U8
+  usecase "Follow GitHub link" as U9
+  usecase "Open email client" as U10
+}
+Visitor --> U1
+Visitor --> U2
+Visitor --> U3
+Visitor --> U4
+Visitor --> U5
+Visitor --> U6
+Visitor --> U7
+Visitor --> U8
+Visitor --> U9
+Visitor --> U10
+note right of U7
+  Automatic on revisit if a valid
+  saved locale is available.
+end note
+@enduml

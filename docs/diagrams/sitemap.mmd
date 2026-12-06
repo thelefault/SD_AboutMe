@@ -1,0 +1,17 @@
+flowchart TD
+    Site["Portfolio / index.html"] --> Header["Header: navigation + language selector"]
+    Header --> Home["#home — Introduction"]
+    Header --> Education["#education — KBTU and previous school"]
+    Header --> Experience["#experience — Bitlab Academy"]
+    Header --> Projects["#projects — Selected projects"]
+    Header --> Skills["#skills — Technical interests and skills"]
+    Header --> Coursework["#coursework — Selected subjects"]
+    Header --> Interests["#interests — Hobbies"]
+    Header --> Achievements["#achievements — Independent activities and achievements"]
+    Header --> Future["#future — Career plans"]
+    Header --> Contact["#contact — Professional links"]
+    Header --> Privacy["#privacy — Privacy statement"]
+    Projects --> GitHub["External: GitHub"]
+    Contact --> GitHub
+    Contact --> Email["External: email client via mailto"]
+    Header --> Locale["en / ru / kk — same anchors in all locales"]
