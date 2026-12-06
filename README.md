@@ -1,44 +1,146 @@
 # Alan Tokin — Personal Portfolio
 
-## Website preview
 <p align="center">
   <img src="./assets/website_preview.png"
-       width="700"
-       alt="Preview">
+       width="850"
+       alt="Alan Tokin — JRPG-inspired Portfolio">
 </p>
 
-Software Engineering TSIS #01. Revised prototype with original blue JRPG-inspired menu typography and dedicated screens, multilingual localization, and a lightweight static architecture. Pending student verification and teacher review.
+An interactive, multilingual personal portfolio inspired by the expressive interface design of **Persona 3 Reload**.
 
-## Run locally
+Rather than following a conventional portfolio layout, this project presents my background, technical skills, projects and professional interests through a game-inspired navigation system.
 
-From the repository root:
+Developed as part of the Software Engineering TSIS #01 assignment at Kazakh-British Technical University (KBTU).
+
+## Features
+
+- Cinematic JRPG-inspired interface
+- Dedicated screens with unique visual compositions
+- Animated menu selection and page transitions
+- English, Russian and Kazakh localization
+- Keyboard, mouse and touchscreen navigation
+- Interactive project archive
+- Responsive desktop and mobile layouts
+- Persistent language preferences
+- Reduced-motion accessibility support
+- Lightweight architecture without external runtime dependencies
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Semantic structure |
+| CSS3 | Visual design, animations and responsive layouts |
+| Vanilla JavaScript | Application logic and navigation |
+| SVG | Original geometric graphics |
+| localStorage | Language preferences |
+| Git | Version control |
+
+No frameworks, build tools or package installations are required.
+
+## Getting Started
+
+Clone the repository and run the following command from its root directory:
 
 ```sh
 python -m http.server 8000 --directory src
 ```
 
-Open `http://localhost:8000/`. Python is only a convenient static development server; any static HTTP server works. Do not double-click `index.html`: browsers can restrict ES module imports on `file://` URLs. No build, npm installation, API credentials or runtime dependencies are required.
+Open [http://localhost:8000](http://localhost:8000) in your browser.
 
-## Controls
+Any static HTTP server can be used instead of Python. Opening `index.html` directly may prevent ES modules from loading correctly.
 
-- Menu: mouse/touch, Tab and Enter; arrow keys move the selection, Enter opens it. On mobile, swipe within the menu to select and use Open section to confirm; direct taps still open links. Native scrolling takes precedence on short screens.
-- Each view has a Main menu link. Escape returns to the menu; browser Back/Forward works with hash routing.
-- The language selector is available in every view. EN, RU and KK share one translation dictionary; the locale preference is stored if browser storage is available.
-- The Projects screen has two selectable previews. The GitHub link points to the supplied profile, not an unverified individual repository.
-- The system reduced-motion preference suppresses CSS animations and pointer parallax at initialization.
+## Navigation Controls
 
-## Repository
+| Input | Action |
+|---|---|
+| ↑ / ↓ | Change menu selection |
+| Enter | Open selected section |
+| Escape | Return to the main menu |
+| Tab | Navigate interactive elements |
+| Mouse / Touch | Select and open sections |
+| Swipe | Change selection on mobile |
+| Browser Back / Forward | Navigate between previously visited screens |
 
-`src/index.html` — semantic views and English fallback; `src/css/` — independent compositions and responsive styles; `src/js/` — initialization, router, project selection, localization, dictionary and storage; `src/assets/` — prior prototype screenshot. `docs/` contains requirements, privacy, original design, previous implementation evidence and the current design change record. `docs/04_ui_overhaul.md` and `docs/design_revision/` document the current routing architecture and supersede conflicting older design descriptions. `AGENTS.md` defines future development instructions.
+Language switching is available throughout the interface without resetting the current screen.
 
-## Deployment (planned)
+## Project Structure
 
-Use InfinityFree's free subdomain and HTTPS. Upload **only the contents of `src/`** to `htdocs/`, preserving `assets`, `css` and `js`. Hash routes do not need server rewrite configuration. Do not upload documentation, evidence, credentials or source repository metadata to the public document root. Test the real hosted site after upload.
+```text
+.
+├── assets/
+│   └── website_preview.png
+├── src/
+│   ├── index.html
+│   ├── assets/
+│   ├── css/
+│   └── js/
+├── docs/
+├── AGENTS.md
+├── README.md
+└── LICENSE
+```
 
-## Privacy, license and limitations
+The application separates presentation, navigation, localization, content dictionaries, animation logic and preference storage into independent components.
 
-The site publishes the student-confirmed name, institutional email, KBTU overview, Go internship and GitHub profile. No forms, accounts, analytics, database or external runtime libraries are used. Only `portfolio.locale` is stored; external services and hosting have separate privacy policies. The current interface does not include a portrait or avatar. The user-supplied game reference is not distributed. Original code is MIT licensed; existing LICENSE is retained. Previous school, confirmed coursework, named external projects and achievements require student confirmation. Full browser/hosting, accessibility and translation validation remains pending. See the verification boundary in `docs/04_ui_overhaul.md`.
+## Engineering Documentation
 
-## Reference-based refinement
+The project follows a documented AI-assisted software development lifecycle:
 
-The visual and interaction refinements are described in `docs/04_reference_adaptation.md`. `cinematic.css`, `motion.js`, `touch-menu.js` and the original `surface-light.svg` add independent menu/transition effects. No source or assets from the reference archive are redistributed.
+- Requirements Analysis and Agile Planning
+- Content, Privacy and Ethics
+- Software Architecture and UML
+- Vibe-Coded Implementation
+- Multilingual and Accessible Experience
+- Testing and Quality Assurance
+- AI Workflow and Agentic Code Review
+- Deployment and Reflection
+
+Engineering documentation and architecture revisions are available in the `docs/` directory.
+
+Repository-specific development instructions are maintained in `AGENTS.md`.
+
+## Deployment
+
+The website is designed for static hosting through InfinityFree.
+
+Upload only the contents of `src/` to the hosting account's `htdocs/` directory. Preserve the existing directory structure.
+
+Hash-based routing eliminates the need for server-side rewrite configuration.
+
+Public deployment and final hosted-site verification remain pending.
+
+## Privacy
+
+The website does not use analytics, tracking scripts, authentication, databases or contact forms.
+
+Only the selected interface language is stored locally in the browser. External services, including GitHub and the hosting provider, are subject to their respective privacy policies.
+
+## Design Inspiration & Credits
+
+The visual direction is inspired by the interface of **Persona 3 Reload**, developed by ATLUS.
+
+Additional technical and visual inspiration:
+
+- [Persona-Portfolio-website by X5464](https://github.com/X5464/Persona-Portfolio-website)
+
+The interface is independently implemented using HTML, CSS and Vanilla JavaScript. No official game assets or third-party repository source code are redistributed.
+
+This is an independent, non-commercial academic project and is not affiliated with ATLUS.
+
+## License
+
+The original source code is distributed under the MIT License. See [LICENSE](./LICENSE) for details.
+
+Third-party intellectual property remains the property of its respective owners.
+
+## Author
+
+**Alan Tokin**
+
+Information Systems student at KBTU
+
+Interested in Computer Graphics, Systems Programming and Game Development.
+
+- GitHub: [thelefault](https://github.com/thelefault)
+- Email: a_tokin@kbtu.kz
